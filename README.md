@@ -36,6 +36,11 @@ Lauren Landrum
 ---
 
 ## SCREENSHOTS:
+<img width="1792" height="1120" alt="AutoGen_Version_History" src="https://github.com/user-attachments/assets/7eb6590c-b2ce-451c-b7b1-a1a523bcb801" />
+<img width="1792" height="1119" alt="Deep_Copy" src="https://github.com/user-attachments/assets/6c46c2ba-a920-4741-a121-0d78f51ea838" />
+<img width="1792" height="1120" alt="Get_Version_Histories" src="https://github.com/user-attachments/assets/c9d0c901-ba0c-419e-bcdc-b4cc8ae55b43" />
+<img width="1792" height="1120" alt="Merge Existing Histories" src="https://github.com/user-attachments/assets/7b3b7957-0d7f-419a-94ad-7ef7358492c1" />
+<img width="1792" height="1120" alt="PrintHistories" src="https://github.com/user-attachments/assets/aaa0ab8a-fc17-430f-a624-199f71a94b68" />
 
 
 ---
@@ -57,11 +62,11 @@ Lauren Landrum
 ---
 
 ## TECHNICAL CONCEPTS DEMONSTRATED:
-Linked List Data Structures: Created custom node and linked list classes to organize document data in order of creation into a singly linked list
-Object Oriented Programming: Utilized custom classes and class methods to print document histories, create a deep copy and demonstrate its independence, merge existing histories into another history chain, and total and print version counts
-Enums: Used Enums to create history descriptions for randomized history version Nodes
-Deep Copy: Designed and implemented a deep copy method that creates a deep copy of a version history chain and one of the nodes is removed to show that the original chain and the copied chain are independent of each other
-Error Handling: Used error handling to prevent invalid user input in the form of a input type mismatch or an input that does not match the ones listed
+Linked List Data Structures: Created custom node and linked list classes to organize document data in order of creation into a singly linked list<br>
+Object Oriented Programming: Utilized custom classes and class methods to print document histories, create a deep copy and demonstrate its independence, merge existing histories into another history chain, and total and print version counts<br>
+Enums: Used Enums to create history descriptions for randomized history version Nodes<br>
+Deep Copy: Designed and implemented a deep copy method that creates a deep copy of a version history chain and one of the nodes is removed to show that the original chain and the copied chain are independent of each other<br>
+Error Handling: Used error handling to prevent invalid user input in the form of a input type mismatch or an input that does not match the ones listed<br>
 
 ---
 
